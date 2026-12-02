@@ -20,8 +20,4 @@ python3 main.py
 
 ## Local verification
 
-Two runs produce byte-identical output (SHA-256 `8943698a7a4f631b68e1f0b8583a5c52e549f709e0cc5476a1777054082b86e7`), and the kit's local grader passes with the process driver:
-
-```sh
-node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
-```
+Two runs produce byte-identical output (SHA-256 `8943698a7a4f631b68e1f0b8583a5c52e549f709e0cc5476a1777054082b86e7`). The kit's `grade-local` cannot run this competition's sealed scorer locally — it reports the scorer/reference data are not published in the kit and the house grades from its own competition directory — so the entry was verified directly against the published gate (1–159 chars, one line, UTF-8, not whitespace-only).
